@@ -1,7 +1,7 @@
 {
-  "version": "1.0.16",
-  "download_url": "https://github.com/ardayesilgul/rove-releases/releases/download/v1.0.16/Rove-Setup-1.0.16-r2.exe",
-  "sha256": "5d295342d77e739ffdff81822613a2da5b60d696ff67c4b8c610b485d0fff100",
-  "changelog": "Bu sürümle birlikte otomatik güncelleme deneyimi daha güvenli ve pürüzsüz hale getirildi, OCR ve belge arama ekranındaki akıcılık artırıldı ve arayüz kararlılığı güçlendirildi.",
+  "version": "1.0.17",
+  "download_url": "https://github.com/ardayesilgul/rove-releases/releases/download/v1.0.17/Rove-Setup-1.0.17.exe",
+  "sha256": "055e349d6c658a93840f991c14da586047d60bbe428635fb72d8abd3a3024775",
+  "changelog": "Dosya adı araması ve belge formatı sayaçları düzeltildi. Dinamik Ada ayrı uygulamaya taşındı.",
   "mandatory": false
 }
