@@ -12,19 +12,20 @@
 
 **Find your files. Search inside their contents. Organize your photos by people.**
 
-Rove brings your files, documents, photos, and everyday desktop controls together in a single workspace. Search beyond file names, organize your growing photo library, and keep the tools you need right at your fingertips while you work.
+Rove brings your files, documents, photos, and applications together in a single workspace. Search beyond file names, organize your growing photo library, and find what you need in seconds without uploading anything to the cloud.
 
 <br/>
 
-[![Version](https://img.shields.io/badge/VERSION-v1.0.16%20STABLE-09090b?style=for-the-badge&labelColor=18181b)](https://github.com/ardayesilgul/rove-releases/releases/tag/v1.0.16)
-[![Platform](https://img.shields.io/badge/PLATFORM-WINDOWS%2010%20%2F%2011%20x64-09090b?style=for-the-badge&labelColor=18181b)](https://github.com/ardayesilgul/rove-releases/releases/tag/v1.0.16)
-[![Privacy](https://img.shields.io/badge/PRIVACY-100%25%20LOCAL%20%26%20OFFLINE-09090b?style=for-the-badge&labelColor=18181b)](https://github.com/ardayesilgul/rove-releases)
+[![Website](https://img.shields.io/badge/WEBSITE-ROVESEARCH.COM-09090b?style=for-the-badge&labelColor=18181b)](https://rovesearch.com)
+[![Version](https://img.shields.io/badge/VERSION-v1.0.17%20STABLE-09090b?style=for-the-badge&labelColor=18181b)](https://github.com/ardayesilgul/rove-releases/releases/tag/v1.0.17)
+[![Platform](https://img.shields.io/badge/PLATFORM-WINDOWS%2010%20%2F%2011%20x64-09090b?style=for-the-badge&labelColor=18181b)](https://github.com/ardayesilgul/rove-releases/releases/tag/v1.0.17)
+[![Privacy](https://img.shields.io/badge/PRIVACY-100%25%20LOCAL%20%26%20OFFLINE-09090b?style=for-the-badge&labelColor=18181b)](https://rovesearch.com)
 
 <br/>
 
-[**DOWNLOAD ROVE FOR WINDOWS (.EXE)**](https://github.com/ardayesilgul/rove-releases/releases/download/v1.0.16/Rove-Setup-1.0.16.exe)
+[**DOWNLOAD ROVE FOR WINDOWS (.EXE)**](https://github.com/ardayesilgul/rove-releases/releases/download/v1.0.17/Rove-Setup-1.0.17.exe)
 
-[Release Notes](https://github.com/ardayesilgul/rove-releases/releases/tag/v1.0.16) &bull; [Report an Issue](https://github.com/ardayesilgul/rove-releases/issues)
+[Website](https://rovesearch.com) &bull; [User Guide](https://rovesearch.com/kilavuz/) &bull; [Blog](https://rovesearch.com/blog/) &bull; [Release Notes](https://github.com/ardayesilgul/rove-releases/releases/tag/v1.0.17) &bull; [Report an Issue](https://github.com/ardayesilgul/rove-releases/issues)
 
 <br/><br/>
 
@@ -114,29 +115,7 @@ Press <kbd>Alt</kbd> + <kbd>Space</kbd> to summon Spotlight. Search for files an
 
 ---
 
-### 5. Live Dynamic Island at the Top of Your Screen
-
-The Dynamic Island provides media controls and a temporary holding area for your files in a subtle capsule at the top of your screen. While you continue working, you can drop a file onto the island to keep it close at hand. Open **Convert** under file actions to choose from available formats; Rove creates a converted copy for you. Supported formats depend on the file type.
-
-<br/>
-
-<div align="center">
-<img src="assets/dynamic_island.gif" alt="Rove Dynamic Island Showcase" width="80%" />
-</div>
-
-<br/>
-
-The Dynamic Island morphs into different tools depending on what you're doing. Control media playback right from the island; skip tracks and adjust volume. Choose between three distinct views.
-
-When you drop a file onto the island, relevant actions open up based on the file type. For images, you get **convert**, **compress**, and **extract image text**; for documents, you get **convert**, **extract text**, and **open file**. Conversion options vary by file type. Actions preserve the original file and create a new copy alongside it.
-
-In the Functional view, text snippets and file paths you copy to the clipboard collect in a temporary shelf, where you can re-copy any item back to your clipboard. **Quick Note**, accessible from the same area, saves your short notes so you can pick up right where you left off.
-
-When browser tabs approach the top of the screen, the island tucks 5px upward so it never blocks you from closing tabs; it hides completely in full-screen games or video playback.
-
----
-
-### 6. Built for Pure Speed, Not Bloat
+### 5. Built for Pure Speed, Not Bloat
 
 Rove runs on an optimized, native local architecture. Photo and file scans run smoothly in the background, allowing you to navigate other parts of the application and continue your computer work uninterrupted.
 
@@ -144,9 +123,9 @@ Rove runs on an optimized, native local architecture. Photo and file scans run s
 
 ## Installation & Getting Started
 
-1. Download the installer: [**Rove-Setup-1.0.16.exe**](https://github.com/ardayesilgul/rove-releases/releases/download/v1.0.16/Rove-Setup-1.0.16.exe)
+1. Download the installer: [**Rove-Setup-1.0.17.exe**](https://github.com/ardayesilgul/rove-releases/releases/download/v1.0.17/Rove-Setup-1.0.17.exe) (or visit [rovesearch.com](https://rovesearch.com))
 2. Run the installer (takes ~15 seconds to finish).
-3. Press <kbd>Alt</kbd> + <kbd>Space</kbd> on your keyboard to summon search, or click the island at the top of your screen.
+3. Press <kbd>Alt</kbd> + <kbd>Space</kbd> on your keyboard to summon Spotlight search, or open Rove to browse Documents, Photos, Image Text, and People.
 
 ---
 
