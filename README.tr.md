@@ -12,19 +12,20 @@
 
 **Dosyalarınızı bulun. İçeriklerinde arayın. Fotoğraflarınızı kişilere göre düzenleyin.**
 
-Rove; dosyalarınızı, belgelerinizi, fotoğraflarınızı ve günlük kontrollerinizi tek bir masaüstü deneyiminde buluşturur. Dosya adının ötesinde arayın, büyüyen fotoğraf arşivinizi düzenleyin ve çalışırken ihtiyaç duyduğunuz araçları elinizin altında tutun.
+Rove; dosyalarınızı, belgelerinizi, fotoğraflarınızı ve uygulamalarınızı tek bir pencerede buluşturur. Dosya adının ötesinde arayın, büyüyen fotoğraf arşivinizi düzenleyin ve hiçbir verinizi buluta yüklemeden aradığınıza saniyeler içinde ulaşın.
 
 <br/>
 
-[![Sürüm](https://img.shields.io/badge/S%C3%9CR%C3%9CM-v1.0.16%20KARARLI-09090b?style=for-the-badge&labelColor=18181b)](https://github.com/ardayesilgul/rove-releases/releases/tag/v1.0.16)
-[![Platform](https://img.shields.io/badge/PLATFORM-WINDOWS%2010%20%2F%2011%20x64-09090b?style=for-the-badge&labelColor=18181b)](https://github.com/ardayesilgul/rove-releases/releases/tag/v1.0.16)
-[![Gizlilik](https://img.shields.io/badge/G%C4%B0ZL%C4%B0L%C4%B0K-%25100%20YEREL%20%26%20%C3%87EVR%C4%B0MDI%C5%9EI-09090b?style=for-the-badge&labelColor=18181b)](https://github.com/ardayesilgul/rove-releases)
+[![Web Sitesi](https://img.shields.io/badge/WEB%20S%C4%B0TES%C4%B0-ROVESEARCH.COM-09090b?style=for-the-badge&labelColor=18181b)](https://rovesearch.com)
+[![Sürüm](https://img.shields.io/badge/S%C3%9CR%C3%9CM-v1.0.17%20KARARLI-09090b?style=for-the-badge&labelColor=18181b)](https://github.com/ardayesilgul/rove-releases/releases/tag/v1.0.17)
+[![Platform](https://img.shields.io/badge/PLATFORM-WINDOWS%2010%20%2F%2011%20x64-09090b?style=for-the-badge&labelColor=18181b)](https://github.com/ardayesilgul/rove-releases/releases/tag/v1.0.17)
+[![Gizlilik](https://img.shields.io/badge/G%C4%B0ZL%C4%B0L%C4%B0K-%25100%20YEREL%20%26%20%C3%87EVR%C4%B0MDI%C5%9EI-09090b?style=for-the-badge&labelColor=18181b)](https://rovesearch.com)
 
 <br/>
 
-[**WINDOWS İÇİN ROVE'U İNDİR (.EXE)**](https://github.com/ardayesilgul/rove-releases/releases/download/v1.0.16/Rove-Setup-1.0.16.exe)
+[**WINDOWS İÇİN ROVE'U İNDİR (.EXE)**](https://github.com/ardayesilgul/rove-releases/releases/download/v1.0.17/Rove-Setup-1.0.17.exe)
 
-[Sürüm Notları](https://github.com/ardayesilgul/rove-releases/releases/tag/v1.0.16) &bull; [Hata Bildir](https://github.com/ardayesilgul/rove-releases/issues)
+[Web Sitesi](https://rovesearch.com) &bull; [Kullanım Kılavuzu](https://rovesearch.com/kilavuz/) &bull; [Blog](https://rovesearch.com/blog/) &bull; [Sürüm Notları](https://github.com/ardayesilgul/rove-releases/releases/tag/v1.0.17) &bull; [Hata Bildir](https://github.com/ardayesilgul/rove-releases/issues)
 
 <br/><br/>
 
@@ -114,29 +115,7 @@ Fatura, tapu, makbuz, araç ruhsatı veya ekran görüntülerinde geçen tutar v
 
 ---
 
-### 5. Ekranın Tepesinde Canlı Dinamik Ada
-
-Dinamik Ada, medya kontrollerini ve dosyalarınız için geçici bir alanı ekranın üstünde küçük bir bölümde sunar. Siz çalışmaya devam ederken bir dosyayı adaya bırakıp elinizin altında tutabilirsiniz. Dosya işlemlerinden **Convert**'i açarak sunulan biçimlerden birini seçin; Rove dönüştürülmüş bir kopya oluşturur. Kullanabileceğiniz biçimler dosyanın türüne göre değişir.
-
-<br/>
-
-<div align="center">
-<img src="assets/dynamic_island.gif" alt="Rove Dinamik Ada Göstergesi" width="80%" />
-</div>
-
-<br/>
-
-Dinamik Ada, o an yaptığınız işe göre farklı araçlara dönüşür. Medya çalarken oynatmayı adadan yönetin; parçalar arasında geçiş yapın ve ses seviyesini ayarlayın. Üç görünüm arasından seçiminizi yapın.
-
-Bir dosyayı adaya bıraktığınızda, dosya türüne uygun işlemler açılır. Görseller için **dönüştürme**, **sıkıştırma** ve **görseldeki metni alma**; belgeler için **dönüştürme**, **metin çıkarma** ve **dosyayı açma** seçenekleri sunulur. Dönüştürme seçenekleri dosya türüne göre değişir. İşlemler kaynak dosyayı koruyup yanında yeni bir kopya oluşturur.
-
-İşlevsel görünümde panoya kopyaladığınız metinler ve dosya yolları geçici rafta toplanır; buradan bir öğeyi yeniden panoya alabilirsiniz. Aynı alandan açılan **Hızlı Not**, kısa notlarınızı saklar ve sonra devam etmenize imkân verir.
-
-Tarayıcı sekmeleri ekran tepesine yaklaştığında 5px yukarı çekilerek sekmeleri kapatmanızı engellemez; tam ekran oyun veya videolarda anında gizlenir.
-
----
-
-### 6. Şişkinlik Değil, Saf Hız İçin Üretildi
+### 5. Şişkinlik Değil, Saf Hız İçin Üretildi
 
 Rove yerel, optimize edilmiş bir mimariyle çalışmaktadır. Fotoğraf ve dosya taramalarını arka planda yürütür. Tarama devam ederken uygulamanın diğer bölümlerini kullanabilir, bilgisayarınızdaki işlerinize devam edebilirsiniz.
 
@@ -144,9 +123,9 @@ Rove yerel, optimize edilmiş bir mimariyle çalışmaktadır. Fotoğraf ve dosy
 
 ## Kurulum ve Başlangıç
 
-1. Kurulum dosyasını indirin: [**Rove-Setup-1.0.16.exe**](https://github.com/ardayesilgul/rove-releases/releases/download/v1.0.16/Rove-Setup-1.0.16.exe)
+1. Kurulum dosyasını indirin: [**Rove-Setup-1.0.17.exe**](https://github.com/ardayesilgul/rove-releases/releases/download/v1.0.17/Rove-Setup-1.0.17.exe) (veya [rovesearch.com](https://rovesearch.com) adresini ziyaret edin)
 2. Kurulumu çalıştırın (yaklaşık 15 saniyede tamamlanır).
-3. Klavyenizden <kbd>Alt</kbd> + <kbd>Space</kbd> tuşuna basarak aramayı açın veya ekranın tepesindeki adaya tıklayın.
+3. Klavyenizden <kbd>Alt</kbd> + <kbd>Space</kbd> tuşuna basarak masaüstü aramasını açın ya da Rove penceresinden Belgeler, Görseller, Görseldeki metin ve Kişiler bölümlerine geçin.
 
 ---
 
